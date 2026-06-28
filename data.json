@@ -1,0 +1,41 @@
+{
+  "event": {
+    "nama": "Sahabat UPTQ UPI Mengabdi",
+    "tahun": "2025/2026",
+    "instansi": "Unit Pengembangan Tilawah Al-Qur'an",
+    "universitas": "Universitas Pendidikan Indonesia",
+    "pengumuman": "Selamat kepada seluruh peserta yang telah dinyatakan LULUS dalam Open Recruitment Panitia Sahabat UPTQ UPI Mengabdi. Terima kasih atas antusiasme dan dedikasi Anda!"
+  },
+  "panitia": [
+    { "nim": "2500170", "nama": "Wildan Abdul Hakim",                    "jabatan": "Koordinator Sekretaris",                       "divisi": "Sekretaris" },
+    { "nim": "2410295", "nama": "Syifa Nabila Salma",                    "jabatan": "Sekretaris",                                   "divisi": "Sekretaris" },
+    { "nim": "2400529", "nama": "Salwa Zakiah A. Suryana",               "jabatan": "Sekretaris",                                   "divisi": "Sekretaris" },
+    { "nim": "2510576", "nama": "Dila Desita",                           "jabatan": "Koordinator Bendahara",                        "divisi": "Bendahara" },
+    { "nim": "2406959", "nama": "Putri Nurhasanah",                      "jabatan": "Bendahara",                                    "divisi": "Bendahara" },
+    { "nim": "2511128", "nama": "Arkaan Nabiil Iskandar",                "jabatan": "Koordinator Acara",                            "divisi": "Acara" },
+    { "nim": "2510801", "nama": "Nadia Fitria",                          "jabatan": "Staf Acara",                                   "divisi": "Acara" },
+    { "nim": "2406365", "nama": "Sahroni",                               "jabatan": "Staf Acara",                                   "divisi": "Acara" },
+    { "nim": "2500522", "nama": "Gimnastiar Ramdani",                    "jabatan": "Staf Acara",                                   "divisi": "Acara" },
+    { "nim": "2400635", "nama": "Lailul Rofi",                           "jabatan": "Koordinator Pengajaran",                       "divisi": "Pengajaran" },
+    { "nim": "2411208", "nama": "Rahma Fauziah Herlanda",                "jabatan": "Staf Pengajaran",                                   "divisi": "Pengajaran" },
+    { "nim": "2307016", "nama": "Nuraisyah Rahmawati",                   "jabatan": "Staf Pengajaran",                                   "divisi": "Pengajaran" },
+    { "nim": "2207937", "nama": "Abdul Majid",                           "jabatan": "Staf Pengajaran",                                   "divisi": "Pengajaran" },
+    { "nim": "2409092", "nama": "Siti Maulida Rahmah",                   "jabatan": "Koordinator Hubungan Masyarakat",              "divisi": "Hubungan Masyarakat" },
+    { "nim": "2408546", "nama": "Rifa Siti Fatimah",                     "jabatan": "Staf Hubungan Masyarakat",                         "divisi": "Hubungan Masyarakat" },
+    { "nim": "2402427", "nama": "Rina Nazilah",                          "jabatan": "Staf Hubungan Masyarakat",                         "divisi": "Hubungan Masyarakat" },
+    { "nim": "2402624", "nama": "Dika Fihara",                           "jabatan": "Staf Hubungan Masyarakat",                         "divisi": "Hubungan Masyarakat" },
+    { "nim": "2501723", "nama": "Nilna Shofa Faturrohim",                "jabatan": "Koordinator Publikasi, Desain, dan Dokumentasi","divisi": "Publikasi, Desain, dan Dokumentasi" },
+    { "nim": "2402941", "nama": "Nelda Alfiah",                          "jabatan": "Staf Publikasi, Desain, dan Dokumentasi",           "divisi": "Publikasi, Desain, dan Dokumentasi" },
+    { "nim": "2507454", "nama": "Seni Septiani",                         "jabatan": "Staf Publikasi, Desain, dan Dokumentasi",           "divisi": "Publikasi, Desain, dan Dokumentasi" },
+    { "nim": "2502217", "nama": "Mawar Nurrahmatillah",                  "jabatan": "Koordinator Konsumsi dan Dana Usaha",          "divisi": "Konsumsi dan Dana Usaha" },
+    { "nim": "2401140", "nama": "Nurul Hikmah Pratiwi",                  "jabatan": "Staf Konsumsi dan Dana Usaha",                     "divisi": "Konsumsi dan Dana Usaha" },
+    { "nim": "2509713", "nama": "Rangga Maulana Dwi Kurniawan",          "jabatan": "Koordinator Logistik",                        "divisi": "Logistik" },
+    { "nim": "2503795", "nama": "M. Fadhil Al Fikri",                    "jabatan": "Staf Logistik",                                    "divisi": "Logistik" },
+    { "nim": "2401345", "nama": "Muhammad Nawaf Maulana Al Anshori",     "jabatan": "Staf Logistik",                                    "divisi": "Logistik" },
+    { "nim": "2504062", "nama": "Muhammad Al Hanif Bin Salfi",           "jabatan": "Koordinator Sponsorship",                     "divisi": "Sponsorship" },
+    { "nim": "250934",  "nama": "Septiani Habibatusaniah",               "jabatan": "Staf Sponsorship",                                 "divisi": "Sponsorship" },
+    { "nim": "2511181", "nama": "Aulia Fitriani",                        "jabatan": "Koordinator Medis",                           "divisi": "Medis" },
+    { "nim": "2500718", "nama": "Sri Amelia Falah",                      "jabatan": "Staf Medis",                                       "divisi": "Medis" },
+    { "nim": "2502208", "nama": "Rossalina",                             "jabatan": "Staf Medis",                                       "divisi": "Medis" }
+  ]
+}
